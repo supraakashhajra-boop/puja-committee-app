@@ -948,4 +948,13 @@ window.addEventListener('load',()=>{try{v275Init();}catch(e){console.error('V2.2
 #currentQrBox img{display:block;margin:8px auto;background:white;padding:8px;border:1px solid #d9e2dc;border-radius:12px}
 </style>
 
+<script>
+// V2.27.6 PWA shell only. Supabase/API requests are deliberately never cached.
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js', { scope: './' })
+      .catch(error => console.warn('PWA service worker registration failed:', error));
+  });
+}
+</script>
 </body></html>
