@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "বাড় নন্দনপুর উত্তরপাড়া বারোয়ারি পূজা কমিটি",
+  "short_name": "Puja Committee",
+  "description": "Puja Committee management, receipts, finance and reports",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f4ef",
+  "theme_color": "#07583d",
+  "icons": [
+    {
+      "src": "puja-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
